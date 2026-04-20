@@ -1,0 +1,2 @@
+﻿from diffusion_core.modules.losses.contperceptual import LPIPSWithDiscriminator
+

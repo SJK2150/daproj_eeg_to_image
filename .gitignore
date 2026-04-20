@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Keep datasets directory, ignore all its contents
+datasets/*
+!datasets/.gitkeep
+
+# Large checkpoint not to push
+pretrains/models/v1-5-pruned.ckpt
+
+# Large model/checkpoint artifacts
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.onnx
+*.h5
+*.hdf5
+*.safetensors
+
+# Large data artifacts
+*.npy
+*.npz
+*.mat
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.pkl
+*.pickle
+
+# Images/media
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.webp
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.bz2
+*.7z
+*.rar
+
+# Generated outputs/logging
+results/
+outputs/
+logs/
+wandb/
+*.log
+
+# Keep folder placeholders
+!datasets/.gitkeep
+!pretrains/.gitkeep
